@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- 2026-12-29 — chore(covers): add the clopper-mill cover target and let the capture script take slugs, so one cover can be re-shot without touching the others
+
 - 2026-09-27 — fix(resume): printable résumé follows the backend's résumé conventions and fits one page (issue #36)
   - Skills print as one labelled, comma-separated row per category; an older flat list prints as a single row
   - LinkedIn left out of the printed header
